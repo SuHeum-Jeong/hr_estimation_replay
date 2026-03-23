@@ -1,0 +1,33 @@
+__pycache__/
+*.pyc
+.venv/
+venv/
+.env
+
+# data
+data/
+*.pkl
+*.npz
+
+# model outputs
+saved_models/
+*.h5
+
+# logs
+logs/
+checkpoints/
+
+# system
+.DS_Store
+.ipynb_checkpoints/
+
+# external repos (optional but recommended)
+external/
+
+# tensorflow / keras
+*.ckpt
+*.pb
+
+# misc
+*.log
+pip-log.txt
