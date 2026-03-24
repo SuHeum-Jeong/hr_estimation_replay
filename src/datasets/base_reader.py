@@ -5,7 +5,7 @@ from dataclasses import dataclass
 from typing import Optional
 import numpy as np
 
-
+# 공통 반환 형식
 @dataclass
 class SessionData:
     dataset_name: str
@@ -28,7 +28,7 @@ class SessionData:
     labels: Optional[np.ndarray] = None
     meta: Optional[dict] = None
 
-
+# 모든 reader가 따라야 하는 최소 인터페이스
 class BaseReader(ABC):
     @abstractmethod
     def list_sessions(self) -> list[str]:
